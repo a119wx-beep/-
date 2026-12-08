@@ -1,0 +1,6 @@
+{
+  "name": "جُذور | JUTHOOR AI",
+  "description": "منصة تعليمية تفاعلية لحفظ وتعليم الحرف اليدوية التراثية في الأحساء — صنعة أهلنا.. نعلّمها للجيل الجاي.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

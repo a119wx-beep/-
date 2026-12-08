@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Amiri", Georgia, serif;
+  --font-sans: "IBM Plex Sans Arabic", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-palm-950: #081C15;
+  --color-palm-900: #0F2E22;
+  --color-palm-800: #184231;
+  --color-palm-700: #235842;
+  --color-palm-100: #E8EFEA;
+
+  --color-ivory-50: #FCFBF8;
+  --color-ivory-100: #F9F6F0;
+  --color-ivory-200: #EFE9DD;
+  --color-ivory-300: #DDD4C2;
+
+  --color-zari-400: #D8B467;
+  --color-zari-500: #B88A3B;
+  --color-zari-600: #966D28;
+  --color-zari-700: #75531C;
+
+  --color-ink-900: #17221D;
+  --color-ink-700: #35443C;
+  --color-ink-500: #5B6B62;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    background-color: var(--color-ivory-100);
+    color: var(--color-ink-900);
+  }
+
+  h1, h2, h3, .font-heritage {
+    font-family: var(--font-display);
+    line-height: 1.35;
+  }
+
+  button, a, input, select, textarea {
+    outline-color: var(--color-zari-500);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-zari-500);
+    outline-offset: 2px;
+  }
+}
+
+/* Subtle Al-Ahsa mud-brick geometric hairline motif */
+.heritage-pattern-subtle {
+  background-image: radial-gradient(rgba(184, 138, 59, 0.14) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
